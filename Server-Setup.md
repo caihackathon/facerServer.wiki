@@ -2,6 +2,7 @@
 
 ### General Setup
 * Install software to /app
+* Extract to /app directory
 * Use symbolic links to create standard names to each directory
 
 **Directories**  
