@@ -4,7 +4,7 @@
 * Install software to /app
 * Use symbolic links to create standard names to each directory
 
-`dr21apl53:webapps:/app>ls -l `  
+	`dr21apl53:webapps:/app>ls -l `  
 	`apache-tomcat-8.0.41`  
 	`jboss-5.1.0.GA`  
 	`jdk -> jdk1.8.0_121`  
