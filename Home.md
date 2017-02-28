@@ -1,7 +1,7 @@
-Welcome to the facerServer wiki!
+## facerServer wiki!
 
-[Server Setup](Server-Setup)
+* [Server Setup](Server-Setup)
 
-[MySQL Connection](MySQL-Connection)
+* [MySQL Connection](MySQL-Connection)
 
-[Developer Setup](Developer-Setup)
+* [Developer Setup](Developer-Setup)
