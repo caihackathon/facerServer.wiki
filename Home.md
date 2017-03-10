@@ -4,4 +4,4 @@
 
 * [MySQL Connection](MySQL-Connection)
 
-* [Developer Setup](Developer-Setup)
+* Git Tips
