@@ -71,7 +71,7 @@ Stop:
 > cd /app/mysql
 > support-files/mysql.server stop
 
-**Auto Login to MySQL**
+**Auto Login to MySQL**  
 vi .my.cnf in $HOME
   
 >	[client]
