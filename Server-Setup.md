@@ -44,21 +44,20 @@ bin/mysql_ssl_rsa_setup --datadir=/app/mysql/mysql-files
 **Create my.cnf file**  
 vi /app/mysql/mysql-files/my.cnf  
   
-`
-		[client]
-		port = 3306
-		socket = /app/mysql/mysql-files//mysql.sock
-		
-		[mysqld]
-		# Basic Settings
-		basedir = /app/mysql
-		datadir = /app/mysql/mysql-files
-		port = 3306
-		socket = /app/mysql/mysql-files/mysql.sock
-		pid-file = /app/mysql/mysql-files/mysql.pid
-		
-		[mysqld_safe]
-		log-error=/app/mysql/mysql-files/mysql.log
-		pid-file = /app/mysql/mysql-files/mysql.pid
-`
+> 		[client]
+> 		port = 3306
+> 		socket = /app/mysql/mysql-files//mysql.sock
+> 		
+> 		[mysqld]
+> 		# Basic Settings
+> 		basedir = /app/mysql
+> 		datadir = /app/mysql/mysql-files
+> 		port = 3306
+> 		socket = /app/mysql/mysql-files/mysql.sock
+> 		pid-file = /app/mysql/mysql-files/mysql.pid
+> 		
+> 		[mysqld_safe]
+> 		log-error=/app/mysql/mysql-files/mysql.log
+> 		pid-file = /app/mysql/mysql-files/mysql.pid
+
   
