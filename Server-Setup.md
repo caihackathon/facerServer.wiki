@@ -27,3 +27,9 @@ Upload and extract to /app
   
 Upload and extract to /app  
   
+**Create Database**  
+(Login as mysql)  
+cd /app/mysql  
+bin/mysqld --initialize  
+bin/mysql_ssl_rsa_setup  
+
