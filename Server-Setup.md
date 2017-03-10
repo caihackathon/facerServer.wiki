@@ -16,7 +16,14 @@
 	`tomcat -> apache-tomcat-8.0.41`  
 
 ### JDK
-
+  
+Upload and extract to /app  
+  
 ### Tomcat
-
+  
+Upload and extract to /app  
+  
 ### MySQL
+  
+Upload and extract to /app  
+  
