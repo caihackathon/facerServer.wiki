@@ -71,16 +71,16 @@ Stop:
 > cd /app/mysql
 > support-files/mysql.server stop
 
+**Change root password**  
+  
+set password for root@localhost = PASSWORD('newpassword');  
+  
 **Auto Login to MySQL**  
 vi .my.cnf in $HOME
   
 >	[client]
 >	user=root
->	password=oldpassword
-  
-**Change root password**  
-  
-set password for root@localhost = PASSWORD('newpassword');  
+>	password=newpassword
   
 **Setup new database**  
   
