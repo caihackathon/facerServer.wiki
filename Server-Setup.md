@@ -27,22 +27,22 @@ Upload and extract to /app
   
 Upload and extract to /app  
   
-`(Login as mysql)`  
+(Login as mysql)  
   
 **Add to profile**  
-`export PATH=$PATH:/usr/local/mysql/bin`  
-`export MYSQL_HOME=/app/mysql/mysql-files`  
+export PATH=$PATH:/usr/local/mysql/bin  
+export MYSQL_HOME=/app/mysql/mysql-files  
   
 **Create database file location**
-`cd /app/mysql`  
-`mkdir mysql-files`  
+cd /app/mysql  
+mkdir mysql-files  
   
 **Database Setup**
-`bin/mysqld --initialize --datadir=/app/mysql/mysql-files`  
-`bin/mysql_ssl_rsa_setup --datadir=/app/mysql/mysql-files`  
+bin/mysqld --initialize --datadir=/app/mysql/mysql-files  
+bin/mysql_ssl_rsa_setup --datadir=/app/mysql/mysql-files  
   
 **Create my.cnf file**  
-`vi /app/mysql/mysql-files/my.cnf`  
+vi /app/mysql/mysql-files/my.cnf  
   
 `		[client]
 		port = 3306
@@ -58,5 +58,6 @@ Upload and extract to /app
 		
 		[mysqld_safe]
 		log-error=/app/mysql/mysql-files/mysql.log
-		pid-file = /app/mysql/mysql-files/mysql.pid`
+		pid-file = /app/mysql/mysql-files/mysql.pid
+`
   
