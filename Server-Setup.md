@@ -37,14 +37,15 @@ export MYSQL_HOME=/app/mysql/mysql-files
 cd /app/mysql  
 mkdir mysql-files  
   
-**Database Setup**
+**Database Setup**  
 bin/mysqld --initialize --datadir=/app/mysql/mysql-files  
 bin/mysql_ssl_rsa_setup --datadir=/app/mysql/mysql-files  
   
 **Create my.cnf file**  
 vi /app/mysql/mysql-files/my.cnf  
   
-`		[client]
+`
+		[client]
 		port = 3306
 		socket = /app/mysql/mysql-files//mysql.sock
 		
