@@ -1,9 +1,14 @@
 ### Required Software  
-* Java JDK 8
-* Tomcat
-* MySQL
-* Maven
+| Software | Version | URL |
+|---|---|---|
+| Java JDK 8 |   |   |
+| MySQL |   |   |
+| Maven |   |   |
+| Eclipse |   |   |
+| Tomcat |   |   |
   
 ### Other Helpful Software
-* MySQL Workbench
-* PostMan
+| Software | Version | URL |
+|---|---|---|
+| MySQL Workbench |   |   |
+| PostMan |   |   |
