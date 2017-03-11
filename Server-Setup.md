@@ -64,11 +64,11 @@ vi /app/mysql/mysql-files/my.cnf
   
 **How To - Start/Stop Database**  
 Start:  
->  cd /app/mysql
+>  cd /app/mysql  
 >  bin/mysqld_safe &
   
 Stop:  
-> cd /app/mysql
+> cd /app/mysql  
 > support-files/mysql.server stop
 
 **Change root password**  
