@@ -5,7 +5,7 @@
 | MySQL | 5.7.17 | [mysql.org](https://dev.mysql.com/downloads/mysql/) |
 | Maven | 3.3.9 | [maven.apache.org](https://maven.apache.org/) |
 | Eclipse |  |  |
-| Tomcat |  |  |
+| Tomcat |  | (Version is based on compatibility with Eclipse) |
   
 ### Other Helpful Software
 | Software | Version | URL |
