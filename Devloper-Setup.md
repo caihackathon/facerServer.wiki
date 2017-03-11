@@ -6,6 +6,7 @@
 | Maven | 3.3.9 | [maven.apache.org](https://maven.apache.org/) |
 | Eclipse |  |  |
 | Tomcat |  | (Version is based on compatibility with Eclipse) |
+| GitHub Desktop |  |  |
   
 ### Other Helpful Software
 | Software | Version | URL |
