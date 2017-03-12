@@ -12,4 +12,4 @@
 | Software | Version | URL |
 |---|---|---|
 | MySQL Workbench |  6.3.9 |   |
-| PostMan |   |   |
+| PostMan |   |  [getpostman.com](https://www.getpostman.com) |
