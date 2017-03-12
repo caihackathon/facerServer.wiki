@@ -4,8 +4,8 @@
 | Java JDK 8 | 8u121 | [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) |
 | MySQL | 5.7.17 | [mysql.org](https://dev.mysql.com/downloads/mysql/) |
 | Maven | 3.3.9 | [maven.apache.org](https://maven.apache.org/) |
-| Eclipse |  |  |
-| Tomcat |  | (Version is based on compatibility with Eclipse) |
+| Eclipse | Mars / Neon | [eclipse.org](https://www.eclipse.org/downloads/) |
+| Tomcat | 8.0 / 9.0 | (Version is based on compatibility with Eclipse) |
 | GitHub Desktop |  |  |
   
 ### Other Helpful Software
