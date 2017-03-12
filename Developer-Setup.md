@@ -11,5 +11,5 @@
 ### Other Helpful Software
 | Software | Version | URL |
 |---|---|---|
-| MySQL Workbench |   |   |
+| MySQL Workbench |  6.3.9 |   |
 | PostMan |   |   |
