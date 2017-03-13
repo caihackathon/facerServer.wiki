@@ -6,10 +6,11 @@
 | Maven | 3.3.9 | [maven.apache.org](https://maven.apache.org/) |
 | Eclipse | Mars / Neon | [eclipse.org](https://www.eclipse.org/downloads/) |
 | Tomcat | 8.0 / 9.0 | (Version is based on compatibility with Eclipse) |
-| GitHub Desktop |  |  |
+
   
 ### Other Helpful Software
 | Software | Version | URL |
 |---|---|---|
+| GitHub Desktop |  |  |
 | MySQL Workbench |  6.3.9 |   |
 | PostMan |   |   |
