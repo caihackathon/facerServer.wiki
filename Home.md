@@ -5,4 +5,4 @@
 * [MySQL Connection](MySQL-Connection)
 
 * [Git Tips](Git-Tips)
-* [Developer Setup](Devloper-Setup)
+* [Developer Setup](Developer-Setup)
