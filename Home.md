@@ -2,7 +2,7 @@
 
 * [Server Setup](Server-Setup)
 
-[Joe Test](Server Setup)
+[Joe Test](Server-Setup)
 
 * [MySQL Connection](MySQL-Connection)
 
