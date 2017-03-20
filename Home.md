@@ -9,4 +9,4 @@
 * [GIT - Command Line](git---Command-Line)
   
 * [HOWTO start developing FacerServerApp](https://github.com/caihackathon/facerServer/wiki/HOWTO-start-developing--FacerServerApp)
-[FacerAPI](https://github.com/caihackathon/facerServer/blob/master/Book2.mht)
+* [FacerAPI](https://github.com/caihackathon/facerServer/blob/master/Book2.mht)
