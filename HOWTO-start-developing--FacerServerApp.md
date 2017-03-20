@@ -37,28 +37,29 @@ Install all necessary software. There is a wiki for that.
 * Deployment Secriptor:  Default
 * JAX-WS Web Services:   Default
 * Jav Resources:
-*     	src\main\java 	                  C:\home\workspace\FacerServerApp\src\main\java\
+
+* **src\main\java**	                  C:\home\workspace\FacerServerApp\src\main\java\
 *             facerserver                   C:\home\workspace\FacerServerApp\src\main\java\facerserver
 * 		FacerResource.java        C:\home\workspace\FacerServerApp\src\main\java\facerserver\FacerResource.java
 *             facerserver.dao               C:\home\workspace\FacerServerApp\src\main\java\facerserver\dao
 * 		ApplicationStatus.java    C:\home\workspace\FacerServerApp\src\main\java\facerserver\daoApplicationStatus.java
 * 		ApplicationStatusDAO.java C:\home\workspace\FacerServerApp\src\main\java\facerserver\daoApplicationStatusDAO.java
 * 		SessionUtil.java          C:\home\workspace\FacerServerApp\src\main\java\facerserver\daoSessionUtil.java
-* 	src\main\resources
+* 	**src\main\resources**
 * 		hibernate.cfg.xml
-* 	src\test\java
+* 	**src\test\java**
 * 		TBD
 * 	Libraries
 * 		Path to libraries added in properties
 * 		or Maven pom file
 * JavaScript Resources:	Default
 * Referenced Libraries:
-			pom.xml          C:\home\workspace\FacerServerApp\pom.xml
+* 			pom.xml          C:\home\workspace\FacerServerApp\pom.xml
 * Deployed Resources:
-* 	webapp                           C:\home\workspace\FacerServerApp\src\main\webapp\   
+* 	**webapp **                          C:\home\workspace\FacerServerApp\src\main\webapp\   
 * 		WEB-INF                  C:\home\workspace\FacerServerApp\src\main\webapp\WEB-INF    
 *                     web.xml		 C:\home\workspace\FacerServerApp\src\main\webapp\WEB-INF\web.xml
-*   	web-resources
+*   	**web-resources**
 * 		    pom.xml
 * 	RemoteSystemsTempFiles: Default
 * src                                      C:\home\workspace\FacerServerApp\src
