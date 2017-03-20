@@ -30,6 +30,9 @@ git push origin master
 ## Manually connect your repository to a remote server
 git remote add origin <server>  
 
+
+***
+
 # Branching
 ## Add a new branch names "feature_x" and switch to it
 git checkout -b feature_x  
@@ -43,6 +46,8 @@ git branch -d feature_x
 ## Push branch to remote repostitory  
 git push origin <branch>  
   
+***
+
 # Update & Merge
 ## Updata local repository to the newest commit
 git pull  
@@ -56,9 +61,13 @@ git add <filename>
 ## Compare changes between branches
 git diff <source_branch> <target_branch>  
   
+***
+
 # Tagging
 ## Create tags for software releases  (1b2eld63ff = first 10 characters of commid id)
 git tag 1.0.0 1b2eld63ff  
+
+***
 
 # Log
 ## Study repository history
@@ -76,6 +85,8 @@ git log --graph --oneline --decorate --all
 ## See files that have changed
 git log --name-status  
   
+***
+
 # Replace local changes
 ## Replace a single file
 git checkout -- <filename>  
