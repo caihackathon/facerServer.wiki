@@ -1,6 +1,6 @@
 ## Where to get git
   
-Download cygwin.  Select git for install.  
+Download cygwin.  Verify git is selected for install.  
   
 Open a Windows command-line window.  Launch the "bash" shell.  Run git from the command line.  
   
