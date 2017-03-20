@@ -69,16 +69,16 @@ Install all necessary software. There is a wiki for that.
 ***
 
 
-1. 1) Customize pom.xml
-2. 2) Customize hibernate.cfg.xml
-3. 3) Customize web.xml
-4. 4) Choose table/tables for your task
-5. 5) Create entity(getters/setters) clas/clasess - facerserver.dao package
-6. 6) Design get,post,put,delete methods for your entity clasess
-7. 7) Create DAO clas/clasess - facerserver.dao package
-8. 8) Modify FacerResource.java clas facerserver package 
+1. Customize pom.xml
+2. Customize hibernate.cfg.xml
+3. Customize web.xml
+4. Choose table/tables for your task
+5. Create entity(getters/setters) clas/clasess - facerserver.dao package
+6. Design get,post,put,delete methods for your entity clasess
+7. Create DAO clas/clasess - facerserver.dao package
+8. Modify FacerResource.java clas facerserver package 
  	add URI <mywebservice> to FacerResource.java - this action will publish your method  from DAO class as Web Service
-9. 10)Run as - maven build install
-10. 11)Run as - Run on the server
-11. 12)Go url : http://localhost:8080/facerServer/webapi/<mywebservice>/	
+9. Run as - maven build install
+10.Run as - Run on the server
+11.Go url : http://localhost:8080/facerServer/webapi/<mywebservice>/	
 
