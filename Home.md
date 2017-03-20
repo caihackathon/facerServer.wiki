@@ -2,9 +2,9 @@
 
 * [Server Setup](Server-Setup)
 
-* [MySQL Connection](MySQL-Connection)
+* [MySQL Connection (for Tomcat server)](MySQL-Connection)
 
-* [Developer Setup](Developer-Setup)
+* [Developer - Environment Setup](Developer-Setup)
 
 * [GIT - Command Line](git---Command-Line)
   
