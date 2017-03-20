@@ -18,8 +18,9 @@ Install all necessary software. There is a wiki for that.
 ***
 
 * Project Name:        FacerServerApp
-* Project URL:         QA: http://dr21apl53:8080/facerServer/webapi/applications/ 
-*                      Local: http://localhost:8080/facerServer/webapi/applications/	
+* Project URL:         
+***                      QA: http://dr21apl53:8080/facerServer/webapi/applications/ **
+***                      Local: http://localhost:8080/facerServer/webapi/applications/	**
 * Project Type:        Web Dynamic Project
 * Project Build Type:  Maven 
 * Project War:         FacerServerApp.war   
