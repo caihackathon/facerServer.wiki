@@ -5,4 +5,7 @@
 * [MySQL Connection](MySQL-Connection)
 
 * [Developer Setup](Developer-Setup)
+
+* [GIT - Command Line]()
+  
 * [HOWTO start developing FacerServerApp](https://github.com/caihackathon/facerServer/wiki/HOWTO-start-developing--FacerServerApp)
