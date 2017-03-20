@@ -7,7 +7,7 @@ Open a Windows command-line window.  Launch the "bash" shell.  Run git from the 
 ## Tip Sheets
 [GitHub](https://education.github.com/git-cheat-sheet-education.pdf) | Jan Krueger  [Front](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-front.svg) -- [Back](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-back.svg)  
   
-## Initiate or close repository
+## Initiate or clone repository
 git clone /path/to/repository  
 git clone username@host:/path/to/repository  
   
