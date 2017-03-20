@@ -82,3 +82,4 @@ Install all necessary software. There is a wiki for that.
 10.Run as - Run on the server
 11.Go url : http://localhost:8080/facerServer/webapi/<mywebservice>/	
 
+[Text Version](https://github.com/caihackathon/facerServer/blob/master/FacerServerAppHowtoStart.txt)
