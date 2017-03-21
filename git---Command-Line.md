@@ -5,7 +5,7 @@ Download cygwin.  Verify git is selected for install.
 Open a Windows command-line window.  Launch the "bash" shell.  Run git from the command line.  
   
 ## Tip Sheets
-[GitHub](https://education.github.com/git-cheat-sheet-education.pdf) | Jan Krueger  [Front](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-front.svg) -- [Back](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-back.svg)  
+[GitHub](https://education.github.com/git-cheat-sheet-education.pdf) | Jan Krueger  [Front](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-front.svg) -- [Back](https://jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2-back.svg) | [githwoto.com](https://githowto.com/)
   
 ## Initiate or clone repository
 git clone /path/to/repository  
