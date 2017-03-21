@@ -99,11 +99,10 @@ git fetch origin
   
 # GIT Configuration
 
-Identity:
-	git config --global user.name "Greg Gass"  
-	git config --global user.email Gregory_Gass@compaid.com  
-	git config --global push.default matching  
+Identity:  
+git config --global user.name "Greg Gass"  
+git config --global user.email Gregory_Gass@compaid.com  
+git config --global push.default matching  
   
 Check Settings:  
-	git config --list  
-
+git config --list  
