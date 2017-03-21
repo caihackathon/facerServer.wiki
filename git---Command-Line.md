@@ -41,7 +41,8 @@ git checkout -b feature_x
 git checkout master  
   
 ## Delete the branch  
-git branch -d feature_x  
+git push origin --delete feature_x(Delete remote branch)  
+git branch -d feature_x  (Delete local branch)
   
 ## Push branch to remote repostitory  
 git push origin <branch>  
