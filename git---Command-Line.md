@@ -47,6 +47,8 @@ git branch -d feature_x  (Delete local branch)
 ## Push branch to remote repostitory  
 git push origin <branch>  
   
+git push <remote-name> <local-branch-name>:<remote-branch-name>  
+  
 ***
 
 # Update & Merge
