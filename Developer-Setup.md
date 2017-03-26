@@ -15,5 +15,6 @@
 | MySQL Workbench |  6.3.9 |   |
 | PostMan |   |   |
 
-### Setup help  
+### Useful stuff  
+[Maven repository](https://mvnrepository.com)
 [web.xml Reference](http://wiki.metawerx.net/wiki/Web.xml)  
