@@ -49,7 +49,7 @@ Open a Windows command-line window.  Launch the "bash" shell.  Run git from the 
 `git push <remote-name> <local-branch-name>:<remote-branch-name>`
   
 ## Replace an entire local branch with remote
-git reset --hard origin/<remote-branch>  
+`git reset --hard origin/<remote-branch>`  
   
 ***
 
