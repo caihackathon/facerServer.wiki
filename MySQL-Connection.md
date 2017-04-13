@@ -1,6 +1,6 @@
 ### Setup Tomcat - Database Connection
 
-** MySQL driver  
+## MySQL driver  
 >     Add MySql connector .jar to CATALINA_HOME/lib
   
 ** CATALINA_HOME/conf/context.xml  
@@ -10,7 +10,7 @@
 >                  url="jdbc:mysql://localhost:3306/facer" />
    
   
-** persistence.xml  
+## persistence.xml  
 >     <?xml version="1.0" encoding="UTF-8"?>
 >     <persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence"
 >      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
