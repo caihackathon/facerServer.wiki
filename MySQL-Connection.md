@@ -1,16 +1,16 @@
-### Setup Tomcat - Database Connection
+## Setup Tomcat - Database Connection
 
-## MySQL driver  
+### MySQL driver  
 >     Add MySql connector .jar to CATALINA_HOME/lib
   
-## CATALINA_HOME/conf/context.xml  
+### CATALINA_HOME/conf/context.xml  
 >     <Resource name="jdbc/facerServerDB" auth="Container" type="javax.sql.DataSource"
 >                  maxTotal="100" maxIdle="30" maxWaitMillis="10000"
 >                  username="root" password="password" driverClassName="com.mysql.jdbc.Driver"
 >                  url="jdbc:mysql://localhost:3306/facer" />
    
   
-## persistence.xml  
+### persistence.xml  
 >     <?xml version="1.0" encoding="UTF-8"?>
 >     <persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence"
 >      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
