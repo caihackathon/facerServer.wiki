@@ -1,10 +1,10 @@
 ### Setup Tomcat - Database Connection
 
-** MySQL driver
+** MySQL driver  
     Add MySql connector .jar to CATALINA_HOME/lib
   
-** CATALINA_HOME/conf/context.xml
-  	  <Resource name="jdbc/facerServerDB" auth="Container" type="javax.sql.DataSource"
+** CATALINA_HOME/conf/context.xml  
+    <Resource name="jdbc/facerServerDB" auth="Container" type="javax.sql.DataSource"
                  maxTotal="100" maxIdle="30" maxWaitMillis="10000"
                  username="root" password="password" driverClassName="com.mysql.jdbc.Driver"
                  url="jdbc:mysql://localhost:3306/facer" />
